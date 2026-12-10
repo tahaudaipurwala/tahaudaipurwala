@@ -1,12 +1,12 @@
 <div align="center">
 
 <!-- HERO GRADIENT BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1e3a8a,75:6d28d9,100:059669&height=210&section=header&text=Hi%2C%20I'm%20Taha%20Udaipurwala&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Architecting%20Autonomous%20Robotics%2C%20Agentic%20AI%20%26%20Distributed%20Systems&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Taha Udaipurwala Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1e3a8a,75:6d28d9,100:059669&height=210&section=header&text=Hi%2C%20I%20am%20Taha%20Udaipurwala&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Autonomous%20Robotics%2C%20Agentic%20AI%20and%20Distributed%20Systems&descSize=17&descAlignY=62" width="100%" alt="Taha Udaipurwala Banner" />
 
 <!-- ROLE TAGLINE -->
 <p>
-  <strong>Software, AI/ML & Robotics Engineer</strong> &bull;
-  <strong>B.Tech CSE (AI & ML) '28 @ IEM Kolkata</strong> &bull;
+  <strong>Software, AI/ML &amp; Robotics Engineer</strong> &bull;
+  <strong>B.Tech CSE (AI &amp; ML) '28 @ IEM Kolkata</strong> &bull;
   <strong>Open-Source Builder</strong>
 </p>
 
@@ -17,7 +17,7 @@
   </a>
   <img src="https://img.shields.io/badge/Focus-Robotics_%26_Embodied_AI-6d28d9?style=for-the-badge&logo=ros&logoColor=white" alt="Robotics" />
   <img src="https://img.shields.io/badge/Stack-C%2B%2B_%7C_Python_%7C_PyTorch_%7C_ROS_2-1d4ed8?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Core Stack" />
-  <img src="https://komarev.com/ghpvc/?username=helloAi0&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=tahaudaipurwala&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
@@ -50,7 +50,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/helloAi0">AWAM — Bimanual Flow-Matching World Model</a></h3>
+      <h3>🤖 <a href="https://github.com/tahaudaipurwala">AWAM — Bimanual Flow-Matching World Model</a></h3>
       <p>Decoupled latent flow matching for bimanual spatial trajectories using custom Triton/CUDA kernels and a frozen LLM cross-attention expert.</p>
       <p>
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
@@ -59,7 +59,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/helloAi0">Project Shadow-Net</a></h3>
+      <h3>🔐 <a href="https://github.com/tahaudaipurwala">Project Shadow-Net</a></h3>
       <p>Hardware-agnostic multi-hop asymmetric wave propagation protocol for dual-offline payments backed by Zero-Knowledge Proofs and ARM TrustZone.</p>
       <p>
         <img src="https://img.shields.io/badge/ZKP_Cryptography-6D28D9?style=flat-square" />
@@ -70,7 +70,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/helloAi0/NeuroAssist-NER">helloAi0 / NeuroAssist-NER</a></h3>
+      <h3>🧠 <a href="https://github.com/helloAi0/NeuroAssist-NER">NeuroAssist-NER</a></h3>
       <p>Full-stack Named Entity Recognition platform combining a cross-platform Flutter client, FastAPI inference engine, Supabase persistence, and Docker.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
@@ -80,7 +80,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛰️ <a href="https://github.com/helloAi0/AeroBaseIndia">helloAi0 / AeroBaseIndia</a></h3>
+      <h3>🛰️ <a href="https://github.com/helloAi0/AeroBaseIndia">AeroBaseIndia</a></h3>
       <p>High-performance aerospace telemetry and systems backend engineered in modern C++ with containerized Kubernetes deployment and CI/CD pipelines.</p>
       <p>
         <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
@@ -141,30 +141,25 @@
 
 <div align="center">
 
-<!-- 3D ISOMETRIC CONTRIBUTION SKYLINE (Generated automatically via Step 2 workflow) -->
+<!-- 3D ISOMETRIC CONTRIBUTION SKYLINE + LANGUAGE DONUT + RADAR CHART (Generated inside your repo by Step 2) -->
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Isometric Contribution Skyline" />
 
 <br/><br/>
 
-<!-- GITHUB STATS & TOP LANGUAGES -->
+<!-- REPO-HOSTED GITHUB STATS & TOP LANGUAGES CARDS (Generated inside your repo by Step 2) -->
 <table>
   <tr>
-    <td width="54%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=helloAi0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=a78bfa&text_color=e2e8f0" width="100%" alt="GitHub Stats" />
+    <td width="50%" align="center">
+      <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="100%" alt="GitHub Stats" />
     </td>
-    <td width="46%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=helloAi0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=e2e8f0" width="100%" alt="Top Languages" />
+    <td width="50%" align="center">
+      <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="100%" alt="Most Commit Languages" />
     </td>
   </tr>
 </table>
 
-<!-- STREAK STATS -->
-<img src="https://streak-stats.demolab.com/?user=helloAi0&theme=tokyonight&hide_border=true&background=0d1117&ring=60a5fa&fire=a78bfa&currStreakLabel=60a5fa" alt="GitHub Streak" />
-
-<br/>
-
-<!-- CONTRIBUTION ACTIVITY GRAPH -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=helloAi0&theme=tokyo-night&bg_color=0d1117&color=93c5fd&line=6366f1&point=34d399&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+<!-- LIVE STREAK STATS -->
+<img src="https://streak-stats.demolab.com/?user=tahaudaipurwala&theme=tokyonight&hide_border=true&background=0d1117&ring=60a5fa&fire=a78bfa&currStreakLabel=60a5fa" alt="GitHub Streak" />
 
 </div>
 
@@ -192,7 +187,7 @@
   </tr>
   <tr>
     <td width="33.3%" valign="top">
-      <h4>🌱 <a href="https://github.com/helloAi0">Verificarbon</a></h4>
+      <h4>🌱 <a href="https://github.com/tahaudaipurwala">Verificarbon</a></h4>
       <p>Biochar carbon removal marketplace architecture connecting verified carbon removal suppliers with enterprise buyers.</p>
       <code>Platform</code> &bull; <code>APIs</code>
     </td>
@@ -202,20 +197,12 @@
       <code>Edge</code> &bull; <code>Web App</code>
     </td>
     <td width="33.3%" valign="top">
-      <h4>⚙️ <a href="https://github.com/helloAi0">Controlled Patch Engine</a></h4>
+      <h4>⚙️ <a href="https://github.com/tahaudaipurwala">Controlled Patch Engine</a></h4>
       <p>Human-in-the-loop automated code patch workflow paired with cryptographic release attestation pipelines.</p>
       <code>DevSecOps</code> &bull; <code>Security</code>
     </td>
   </tr>
 </table>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=helloAi0&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%" alt="GitHub Trophies" />
-</div>
 
 ---
 
@@ -228,7 +215,7 @@
   <a href="https://www.linkedin.com/in/taha-udaipurwala/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/helloAi0">
+  <a href="https://github.com/tahaudaipurwala">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:tahaudaipurwala68@gmail.com">
