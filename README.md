@@ -3,14 +3,19 @@
 <!-- HERO GRADIENT BANNER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1e3a8a,75:6d28d9,100:059669&height=210&section=header&text=Hi%2C%20I%20am%20Taha%20Udaipurwala&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Autonomous%20Robotics%2C%20Agentic%20AI%20and%20Distributed%20Systems&descSize=17&descAlignY=62" width="100%" alt="Taha Udaipurwala Banner" />
 
-<!-- ROLE TAGLINE -->
+<!-- ANIMATED ROLE SUBTITLE -->
+<a href="https://taha-portfolio.tahaudaipurwala68.workers.dev/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=760&height=34&lines=Autonomous+Robotics+%26+ROS+2+Jazzy+Systems;Decoupled+Latent+Flow+Matching+%26+Agentic+World+Models;High-Throughput+C%2B%2B20+%26+Distributed+Backends;Full-Stack+AI+Applications+%26+Zero-Knowledge+Protocols" alt="Typing Subtitle" />
+</a>
+
+<!-- ROLE & INSTITUTION TAGLINE -->
 <p>
   <strong>Software, AI/ML &amp; Robotics Engineer</strong> &bull;
   <strong>B.Tech CSE (AI &amp; ML) '28 @ IEM Kolkata</strong> &bull;
   <strong>Open-Source Builder</strong>
 </p>
 
-<!-- STATUS & FOCUS BADGES -->
+<!-- PRIMARY ACTION & STATUS BADGES -->
 <p>
   <a href="https://taha-portfolio.tahaudaipurwala68.workers.dev/">
     <img src="https://img.shields.io/badge/Portfolio-Live-059669?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio" />
@@ -30,15 +35,15 @@
   <tr>
     <td width="33.3%" valign="top">
       <h4>⚡ What I Build</h4>
-      <p>End-to-end autonomous robotics stacks, physics-informed neural solvers, low-latency C++ backends, and production full-stack AI applications.</p>
+      <p>End-to-end autonomous robotics stacks, physics-informed neural solvers, low-latency C++ backends, and production full-stack AI systems.</p>
     </td>
     <td width="33.3%" valign="top">
       <h4>🔬 Current Research</h4>
-      <p>Decoupled latent flow matching for bimanual manipulation in agentic world models (Isaac Gym / RoboTwin) and offline zero-knowledge mesh protocols.</p>
+      <p>Decoupled latent flow matching for bimanual spatial trajectories in agentic world models (Isaac Gym / RoboTwin) and offline zero-knowledge mesh protocols.</p>
     </td>
     <td width="33.3%" valign="top">
       <h4>🤝 Collaboration</h4>
-      <p>Open to robotics &amp; AI engineering internships, embodied AI research collaborations, and high-throughput distributed systems projects.</p>
+      <p>Open to robotics &amp; AI engineering internships, embodied AI research collaborations, and high-throughput distributed systems engineering.</p>
     </td>
   </tr>
 </table>
@@ -51,7 +56,8 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/tahaudaipurwala">AWAM — Bimanual Flow-Matching World Model</a></h3>
-      <p>Decoupled latent flow matching for bimanual spatial trajectories using custom Triton/CUDA kernels and a frozen LLM cross-attention expert.</p>
+      <p><kbd>Embodied AI</kbd> <kbd>Research</kbd></p>
+      <p>Decoupled latent flow matching for bimanual spatial trajectories powered by custom Triton/CUDA kernels and a frozen LLM cross-attention expert.</p>
       <p>
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
         <img src="https://img.shields.io/badge/CUDA_%2F_Triton-76B900?style=flat-square&logo=nvidia&logoColor=white" />
@@ -60,6 +66,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>🔐 <a href="https://github.com/tahaudaipurwala">Project Shadow-Net</a></h3>
+      <p><kbd>Cryptography</kbd> <kbd>Systems Protocol</kbd></p>
       <p>Hardware-agnostic multi-hop asymmetric wave propagation protocol for dual-offline payments backed by Zero-Knowledge Proofs and ARM TrustZone.</p>
       <p>
         <img src="https://img.shields.io/badge/ZKP_Cryptography-6D28D9?style=flat-square" />
@@ -70,8 +77,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/helloAi0/NeuroAssist-NER">NeuroAssist-NER</a></h3>
-      <p>Full-stack Named Entity Recognition platform combining a cross-platform Flutter client, FastAPI inference engine, Supabase persistence, and Docker.</p>
+      <h3>🧠 <a href="https://github.com/tahaudaipurwala/NeuroAssist-NER">NeuroAssist-NER</a></h3>
+      <p><kbd>Production NLP</kbd> <kbd>Full-Stack</kbd></p>
+      <p>End-to-end Named Entity Recognition platform pairing a cross-platform Flutter client with a FastAPI inference engine, Supabase, and Docker.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
@@ -80,7 +88,8 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛰️ <a href="https://github.com/helloAi0/AeroBaseIndia">AeroBaseIndia</a></h3>
+      <h3>🛰️ <a href="https://github.com/tahaudaipurwala/AeroBaseIndia">AeroBaseIndia</a></h3>
+      <p><kbd>Aerospace Systems</kbd> <kbd>Cloud-Native</kbd></p>
       <p>High-performance aerospace telemetry and systems backend engineered in modern C++ with containerized Kubernetes deployment and CI/CD pipelines.</p>
       <p>
         <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
@@ -137,31 +146,33 @@
 
 ---
 
-## 📊 Contribution Insights & Activity
+## 📊 Contribution Activity & Engineering Domains
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com/?user=tahaudaipurwala&theme=tokyonight&border=1e293b&background=0d1117&ring=60a5fa&fire=a78bfa&currStreakLabel=60a5fa" alt="GitHub Streak" />
+</div>
 
-<!-- 3D ISOMETRIC CONTRIBUTION SKYLINE + LANGUAGE DONUT + RADAR CHART (Generated inside your repo by Step 2) -->
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Isometric Contribution Skyline" />
+<br/>
 
-<br/><br/>
-
-<!-- REPO-HOSTED GITHUB STATS & TOP LANGUAGES CARDS (Generated inside your repo by Step 2) -->
 <table>
   <tr>
-    <td width="50%" align="center">
-      <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="100%" alt="GitHub Stats" />
+    <td width="33.3%" valign="top">
+      <h4>🦾 Embodied AI &amp; Robotics</h4>
+      <p>Autonomous navigation, kinematics, SLAM pipelines, and simulation-to-real bimanual manipulation architectures.</p>
+      <p><kbd>ROS 2 Jazzy</kbd> <kbd>Isaac Gym</kbd> <kbd>Flow Matching</kbd></p>
     </td>
-    <td width="50%" align="center">
-      <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="100%" alt="Most Commit Languages" />
+    <td width="33.3%" valign="top">
+      <h4>⚙️ Systems &amp; Security</h4>
+      <p>Low-latency C++20 engines, containerized microservice orchestration, cryptographic attestation, and offline mesh protocols.</p>
+      <p><kbd>C++20</kbd> <kbd>Kubernetes</kbd> <kbd>ZKP</kbd> <kbd>CUDA/Triton</kbd></p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h4>🧠 Applied ML &amp; Full-Stack</h4>
+      <p>Physics-informed neural PDE solvers, production NLP inference APIs, and cross-platform Flutter &amp; edge web clients.</p>
+      <p><kbd>PyTorch</kbd> <kbd>FastAPI</kbd> <kbd>Flutter</kbd> <kbd>Docker</kbd></p>
     </td>
   </tr>
 </table>
-
-<!-- LIVE STREAK STATS -->
-<img src="https://streak-stats.demolab.com/?user=tahaudaipurwala&theme=tokyonight&hide_border=true&background=0d1117&ring=60a5fa&fire=a78bfa&currStreakLabel=60a5fa" alt="GitHub Streak" />
-
-</div>
 
 ---
 
@@ -170,17 +181,17 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <h4>🌊 <a href="https://github.com/helloAi0/pinnflow">PinnFlow</a></h4>
+      <h4>🌊 <a href="https://github.com/tahaudaipurwala/pinnflow">PinnFlow</a></h4>
       <p>Physics-Informed Neural Network framework reconstructing unsteady incompressible fluid flows from sparse, noisy sensor data.</p>
       <code>Scientific ML</code> &bull; <code>PINNs</code>
     </td>
     <td width="33.3%" valign="top">
-      <h4>🦾 <a href="https://github.com/helloAi0/Mobile_robot">Mobile_robot</a></h4>
+      <h4>🦾 <a href="https://github.com/tahaudaipurwala/Mobile_robot">Mobile_robot</a></h4>
       <p>ROS 2 Jazzy autonomous mobile robot workspace featuring hardware teleoperation, kinematics, and SLAM navigation.</p>
       <code>ROS 2</code> &bull; <code>Robotics</code>
     </td>
     <td width="33.3%" valign="top">
-      <h4>📝 <a href="https://github.com/helloAi0/NotesMakerAI">NotesMakerAI</a></h4>
+      <h4>📝 <a href="https://github.com/tahaudaipurwala/NotesMakerAI">NotesMakerAI</a></h4>
       <p>AI-powered knowledge synthesis engine packaged into cross-platform desktop installers via automated GitHub Actions builds.</p>
       <code>Desktop App</code> &bull; <code>CI/CD</code>
     </td>
@@ -197,7 +208,7 @@
       <code>Edge</code> &bull; <code>Web App</code>
     </td>
     <td width="33.3%" valign="top">
-      <h4>⚙️ <a href="https://github.com/tahaudaipurwala">Controlled Patch Engine</a></h4>
+      <h4>🛡️ <a href="https://github.com/tahaudaipurwala">Controlled Patch Engine</a></h4>
       <p>Human-in-the-loop automated code patch workflow paired with cryptographic release attestation pipelines.</p>
       <code>DevSecOps</code> &bull; <code>Security</code>
     </td>
